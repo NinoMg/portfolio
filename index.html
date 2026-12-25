@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nino Magni — Desarrollador Backend &amp; Full-Stack</title>
-  <meta name="description" content="Portfolio de Nino Magni: desarrollador backend enfocado en Flask, PostgreSQL y operación de aplicaciones reales en producción. Proyecto principal: Agendra, SaaS multi-tenant de gestión de turnos.">
+  <meta name="description" content="Portfolio de Nino Magni: desarrollador backend enfocado en Flask, PostgreSQL y operación de aplicaciones reales en producción. Proyecto principal: Looks, turnos online para una peluquería, en producción.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,6 +29,7 @@
       </button>
 
       <ul class="d-none d-lg-flex align-items-center gap-1 mb-0" style="list-style:none;">
+        <li><a class="nav-link" href="#looks">Looks</a></li>
         <li><a class="nav-link" href="#agendra">Agendra</a></li>
         <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
         <li><a class="nav-link" href="#habilidades">Habilidades</a></li>
@@ -38,6 +39,7 @@
         Contactarme <i class="bi bi-arrow-down"></i>
       </a>
     </nav>
+  </header>
 
     <div class="offcanvas offcanvas-end" tabindex="-1" id="navOffcanvas" aria-labelledby="navOffcanvasLabel">
       <div class="offcanvas-header">
@@ -46,6 +48,7 @@
       </div>
       <div class="offcanvas-body">
         <ul class="list-unstyled d-grid gap-3 fs-5">
+          <li><a class="nav-link" data-bs-dismiss="offcanvas" href="#looks">Looks</a></li>
           <li><a class="nav-link" data-bs-dismiss="offcanvas" href="#agendra">Agendra</a></li>
           <li><a class="nav-link" data-bs-dismiss="offcanvas" href="#proyectos">Proyectos</a></li>
           <li><a class="nav-link" data-bs-dismiss="offcanvas" href="#habilidades">Habilidades</a></li>
@@ -53,7 +56,7 @@
         </ul>
       </div>
     </div>
-  </header>
+
 
   <main id="top">
 
@@ -69,14 +72,14 @@
         </div>
 
         <p class="lede">
-          Construyo aplicaciones web con Flask y PostgreSQL, y las opero yo mismo en producción:
-          servidor Linux, base de datos, dominio y sistema de pagos. Actualmente cursando la
+          Construyo aplicaciones web con Flask y PostgreSQL, y las llevo a producción:
+          despliegue, base de datos, dominio y pagos. Actualmente cursando la
           Tecnicatura Superior en Desarrollo de Software en San Rafael, Mendoza.
         </p>
 
         <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
-          <a href="#agendra" class="btn btn-accent d-inline-flex align-items-center gap-2">
-            Ver Agendra <i class="bi bi-arrow-down"></i>
+          <a href="#looks" class="btn btn-accent d-inline-flex align-items-center gap-2">
+            Ver Looks <i class="bi bi-arrow-down"></i>
           </a>
           <a href="#contacto" class="btn btn-outline-light-custom d-inline-flex align-items-center gap-2">
             Contactarme <i class="bi bi-envelope"></i>
@@ -94,27 +97,64 @@
       </div>
     </section>
 
-    <!-- ============ PROYECTO PRINCIPAL: AGENDRA ============ -->
-    <section id="agendra" class="section section-alt" aria-labelledby="agendra-title">
+    <!-- ============ PROYECTO PRINCIPAL: LOOKS ============ -->
+    <section id="looks" class="section section-alt" aria-labelledby="looks-title">
       <div class="container-narrow">
         <div class="section-heading reveal mb-4">
           <span class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Proyecto principal</span>
-          <h2 id="agendra-title">Agendra — SaaS multi-tenant en producción</h2>
-          <p>El proyecto que diseñé, desarrollé y opero de punta a punta de forma completamente independiente. También es el que mejor refleja cómo trabajo con clientes reales, del primer contacto al soporte post-entrega.</p>
+          <h2 id="looks-title">Looks: turnos para una peluquería real</h2>
+          <p>Una aplicación hecha a medida para un negocio que quería su propio sistema de reservas, con cada peluquero manejando lo suyo.</p>
         </div>
 
         <div class="featured-project reveal">
           <div class="fp-media">
-            <span class="fp-flag"><span class="pulse-dot" aria-hidden="true"></span>Producción · 3 negocios activos</span>
+            <span class="fp-flag"><span class="pulse-dot" aria-hidden="true"></span>En producción</span>
+            <img src="img/looks.png" alt="Portada de Looks Peluquería con la elección de peluquero, con perfiles de demostración">
+          </div>
+          <div class="fp-body">
+            <h3>Looks</h3>
+            <p class="fp-desc">
+              El cliente elige peluquero, servicio y horario, y después puede consultar su turno.
+              Cada peluquero tiene sus propios servicios, precios y horarios, y mesa de entrada
+              administra la agenda semanal de todo el local. Desplegada en Railway con dominio propio.
+            </p>
+            <div class="fp-tags">
+              <span class="tenant-tag">Python</span>
+              <span class="tenant-tag">Flask</span>
+              <span class="tenant-tag">SQLAlchemy</span>
+              <span class="tenant-tag">PostgreSQL</span>
+              <span class="tenant-tag">JavaScript</span>
+              <span class="tenant-tag">Railway</span>
+            </div>
+            <div class="fp-actions">
+              <a href="https://lookspeluqueria.com.ar" target="_blank" rel="noopener" class="btn btn-accent d-inline-flex align-items-center gap-2">
+                Visitar el sitio <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASO DE ESTUDIO: AGENDRA ============ -->
+    <section id="agendra" class="section" aria-labelledby="agendra-title">
+      <div class="container-narrow">
+        <div class="section-heading reveal mb-4">
+          <span class="eyebrow">Caso de estudio</span>
+          <h2 id="agendra-title">Agendra: una plataforma multi-tenant</h2>
+          <p>La diseñé y desarrollé solo. La operé en producción con negocios reales en un VPS; hoy hay una demo.</p>
+        </div>
+
+        <div class="featured-project reveal">
+          <div class="fp-media">
             <img src="img/agendra-featured.png" alt="Página de reserva de turnos de Agendra para el negocio Barba Negra">
           </div>
           <div class="fp-body">
-            <h3>Agendra</h3>
+            <h3>De una sola barbería a una plataforma</h3>
             <p class="fp-desc">
-              Plataforma de gestión de turnos multi-tenant: cada negocio tiene su propio subdominio,
-              su configuración y su panel de administración, todo corriendo sobre un mismo VPS que
-              administro a mano. Incluye cobro de seña con Mercado Pago Checkout Pro y SSL wildcard
-              automático para cualquier negocio nuevo.
+              Empezó como la agenda de una barbería y la reescribí para que cada negocio tuviera su
+              subdominio, su configuración y su panel. Corría sobre un VPS que administraba a mano,
+              con cobro de seña por Mercado Pago Checkout Pro y SSL wildcard con renovación automática.
             </p>
             <div class="fp-tags">
               <span class="tenant-tag">Python</span>
@@ -127,29 +167,24 @@
               <span class="tenant-tag">Multi-tenant</span>
             </div>
             <div class="fp-actions">
-              <a href="https://agendra.com.ar/" target="_blank" rel="noopener" class="btn btn-accent d-inline-flex align-items-center gap-2">
-                Ver caso de estudio completo <i class="bi bi-box-arrow-up-right"></i>
-              </a>
-              <a href="https://demo.agendra.com.ar" target="_blank" rel="noopener" class="btn btn-outline-light-custom d-inline-flex align-items-center gap-2">
-                Probar demo
-              </a>
-              <a href="https://github.com/NinoMg/AgendaDeTurnos" target="_blank" rel="noopener" class="btn btn-outline-light-custom d-inline-flex align-items-center gap-2">
-                <i class="bi bi-github"></i> Código
+              <a href="https://agendadeturnos.onrender.com" target="_blank" rel="noopener" class="btn btn-outline-light-custom d-inline-flex align-items-center gap-2">
+                Abrir la demo <i class="bi bi-box-arrow-up-right"></i>
               </a>
             </div>
+            <p class="small text-secondary mt-2 mb-0">La demo está en un plan gratuito: si estaba dormida, puede tardar cerca de un minuto en abrir.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============ PROYECTOS ============ -->
-    <section id="proyectos" class="section" aria-labelledby="proyectos-title">
+    <section id="proyectos" class="section section-alt" aria-labelledby="proyectos-title">
       <div class="container-narrow">
         <div class="tier-label reveal">
           <h2 id="proyectos-title">Proyectos</h2>
-          <span class="tier-count">(3)</span>
+          <span class="tier-count">(4)</span>
         </div>
-        <p class="tier-intro reveal">Proyectos que construí de cero, algunos por iniciativa propia y otros como parte de distintas certificaciones.</p>
+        <p class="tier-intro reveal">Proyectos que construí de cero: para una organización, por iniciativa propia y como parte de distintas certificaciones.</p>
 
         <div class="row g-4"><!--
           <div class="col-md-6">
@@ -177,6 +212,26 @@
             </article>
           </div>
 -->
+          <div class="col-md-6">
+            <article class="project-card reveal">
+              <div class="pc-banner"><img src="img/cascos-gel.png" alt="Historial de préstamos de cascos de gel, con pacientes ficticios"></div>
+              <div class="pc-body">
+                <div class="pc-icon"><i class="bi bi-clipboard2-pulse"></i></div>
+                <h3>Préstamo de cascos de gel</h3>
+                <p class="pc-desc">Para una fundación sin fines de lucro que presta cascos de hipotermia capilar: stock, pacientes, préstamos, vencimientos y devoluciones. La captura usa datos ficticios.</p>
+                <div class="pc-tags">
+                  <span class="tenant-tag">Flask</span>
+                  <span class="tenant-tag">PostgreSQL</span>
+                  <span class="tenant-tag">JWT</span>
+                  <span class="tenant-tag">JavaScript</span>
+                </div>
+                <div class="pc-actions">
+                  <span class="pc-nogithub"><i class="bi bi-lock"></i> Sin acceso público: maneja datos de pacientes</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
           <div class="col-md-6">
             <article class="project-card reveal">
               <div class="pc-banner"><img src="img/proyecto-productos.png" alt="Panel de administración de Sistema de Gestión de Productos, mostrando el formulario de alta de producto"></div>
@@ -238,11 +293,6 @@
           </div>
         </div>
 
-        <!--
-          Proyecto de la ONG (gorros de hipotermia capilar / Práctica Profesionalizante III)
-          removido a propósito: todavía está en etapa de planificación, sin nada concreto
-          para mostrar. Reincorporar cuando haya al menos un prototipo o repo real.
-        -->
       </div>
     </section>
 
@@ -252,7 +302,7 @@
         <div class="section-heading reveal mb-5">
           <span class="eyebrow">Habilidades</span>
           <h2 id="habilidades-title">Qué puedo hacer</h2>
-          <p>Capacidades que ya puse en práctica operando un producto real, con clientes reales — no solo en un entorno de curso.</p>
+          <p>Capacidades que ya puse en práctica en proyectos con clientes reales, no solo en un entorno de curso.</p>
         </div>
 
         <div class="row g-3">
@@ -260,10 +310,10 @@
             <div class="capability-item reveal"><i class="bi bi-layers cap-icon"></i><span>Diseño arquitecturas multi-tenant con aislamiento de datos por cliente.</span></div>
           </div>
           <div class="col-md-6 col-lg-4">
-            <div class="capability-item reveal"><i class="bi bi-hdd-rack cap-icon"></i><span>Despliego y opero aplicaciones en un VPS Linux propio (Nginx, Gunicorn, systemd).</span></div>
+            <div class="capability-item reveal"><i class="bi bi-hdd-rack cap-icon"></i><span>Despliego aplicaciones en Railway y en VPS Linux (Nginx, Gunicorn, systemd).</span></div>
           </div>
           <div class="col-md-6 col-lg-4">
-            <div class="capability-item reveal"><i class="bi bi-shield-check cap-icon"></i><span>Configuro SSL wildcard y DNS para subdominios que se crean dinámicamente.</span></div>
+            <div class="capability-item reveal"><i class="bi bi-shield-check cap-icon"></i><span>Configuré SSL wildcard y DNS para subdominios que se crean dinámicamente.</span></div>
           </div>
           <div class="col-md-6 col-lg-4">
             <div class="capability-item reveal"><i class="bi bi-credit-card-2-front cap-icon"></i><span>Integro pasarelas de pago reales, incluyendo diagnóstico de errores en producción.</span></div>
@@ -272,7 +322,7 @@
             <div class="capability-item reveal"><i class="bi bi-sliders cap-icon"></i><span>Construyo CRUDs y paneles de administración con Flask y PostgreSQL.</span></div>
           </div>
           <div class="col-md-6 col-lg-4">
-            <div class="capability-item reveal"><i class="bi bi-people cap-icon"></i><span>Gestiono la relación con el cliente de punta a punta: desde la venta inicial hasta el soporte post-entrega.</span></div>
+            <div class="capability-item reveal"><i class="bi bi-people cap-icon"></i><span>Gestiono la relación con el cliente de punta a punta: desde el primer contacto hasta el soporte post-entrega.</span></div>
           </div>
         </div>
       </div>
